@@ -1,0 +1,6 @@
+{
+  "name": "WordMind",
+  "description": "Complete offline-first Android system keyboard (InputMethodService) with full QWERTY, symbols, emoji search/categories, clipboard history, cursor control, customizable themes/height, and offline phonetic intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

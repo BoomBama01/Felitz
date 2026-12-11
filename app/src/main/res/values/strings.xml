@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">WordMind</string>
+    <string name="ime_name">WordMind</string>
+    <string name="ime_subtype_en">English (WordMind)</string>
+    <string name="enable_keyboard_button">1. Enable WordMind</string>
+    <string name="switch_keyboard_button">2. Select WordMind</string>
+    <string name="test_keyboard_label">Test WordMind Keyboard</string>
+    <string name="test_keyboard_placeholder">Tap here to test typing, emoji, clipboard, or phonetic correction (e.g. karunta, frend, tomoro)…</string>
+    <string name="settings_tab_setup">Setup</string>
+    <string name="settings_tab_preferences">Preferences</string>
+    <string name="settings_tab_dictionary">Dictionary</string>
+    <string name="add_custom_word_label">Add personal protected word</string>
+    <string name="add_custom_word_button">Add</string>
+    <string name="reset_personalization_button">Reset Learned Data</string>
+</resources>
